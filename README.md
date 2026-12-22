@@ -465,27 +465,27 @@ match client.lookup_ip_geolocation(&LookupIpGeolocationRequest {
 ## Frequently Asked Questions
 
 <details>
-<summary>Can I request XML and still get typed models?</summary>
+<summary>Can I Request XML and Still Get Typed Models?</summary>
 No. Typed methods only support JSON. Use `lookup_ip_geolocation_raw` or `bulk_lookup_ip_geolocation_raw` for XML.
 </details>
 
 <details>
-<summary>Why is the Cargo package name different from the library import?</summary>
+<summary>Why Is the Cargo Package Name Different from the Library Import?</summary>
 The published package name is `ip-geolocation-api-rust-sdk`, but the crate you import in Rust code is `ipgeolocation`.
 </details>
 
 <details>
-<summary>Why are so many response fields Option values?</summary>
+<summary>Why Are So Many Response Fields Option Values?</summary>
 Optional fields let the SDK preserve omitted API fields instead of inventing empty values for data the API did not send.
 </details>
 
 <details>
-<summary>Does domain lookup work on the free plan?</summary>
+<summary>Does Domain Lookup Work on the Free Plan?</summary>
 No. Domain lookup is a paid-plan feature.
 </details>
 
 <details>
-<summary>Is this client async?</summary>
+<summary>Is This Client Async?</summary>
 Not yet. The current client is blocking and uses `reqwest::blocking`.
 </details>
 
